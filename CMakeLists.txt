@@ -1,18 +1,15 @@
 cmake_minimum_required(VERSION 3.21)
 
-# Display name used by the documentation (the CMake project itself is lowercase
-# "cloader" so that find_package(cloader) looks natural).
-set(CLOADER_PROJECT_NAME "Cloader")
-
-include(cmake/version.cmake)
-
 project(
     cloader
-    VERSION "${CLOADER_VERSION}"
+    VERSION 1.0.0
     DESCRIPTION "A tiny cross-platform C++ class loader library."
     HOMEPAGE_URL "https://github.com/Lord-Turmoil/cloader"
     LANGUAGES CXX
 )
+    
+set(CLOADER_PROJECT_NAME "Cloader")
+set(CLOADER_VERSION "${PROJECT_VERSION}")
 
 include(GNUInstallDirs)
 include(cmake/common.cmake)
